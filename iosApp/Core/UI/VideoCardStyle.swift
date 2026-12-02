@@ -3,11 +3,13 @@ import SwiftUI
 enum VideoCoverLayout: Equatable {
     case landscape
     case hanimePortrait
+    case square
 
     var aspectRatio: CGFloat {
         switch self {
         case .landscape: 16.0 / 9.0
         case .hanimePortrait: 268.0 / 394.0
+        case .square: 1.0
         }
     }
 }
