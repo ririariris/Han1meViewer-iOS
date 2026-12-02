@@ -260,10 +260,10 @@ struct SearchVideoCard: View {
             // Footer row: artist on the left (auto-scrolls if too long),
             // upload time on the right.
             HStack(spacing: 6) {
-                if case .landscape = coverLayout {
-                    MarqueeText(text: video.artistLabel)
-                } else {
+                if case .hanimePortrait = coverLayout {
                     Spacer(minLength: 0)
+                } else {
+                    MarqueeText(text: video.artistLabel)
                 }
                 if let uploadTime = video.uploadTime, !uploadTime.isEmpty {
                     Text(uploadTime)
