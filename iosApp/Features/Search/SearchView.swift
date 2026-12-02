@@ -111,7 +111,7 @@ struct SearchView: View {
             if VideoCardGridPreference.requestedCount(videoGridColumns) != nil {
                 resultGrid(snapshot: snapshot)
             } else {
-                resultList(snapshot: snapshot)
+                resultGrid(snapshot: snapshot)
             }
         }
     }
@@ -248,10 +248,10 @@ struct SearchView: View {
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)
                 } else {
-                    VideoCardGrid(defaultColumns: [GridItem(.adaptive(minimum: 160), spacing: 12)]) {
+                    VideoCardGrid(defaultColumns: [GridItem(.adaptive(minimum: 156), spacing: 12)]) {
                         ForEach(snapshot.results) { video in
                             resultLink(video) {
-                                SearchVideoCard(video: video, coverLayout: resultCoverLayout)
+                                SearchVideoCard(video: video, coverLayout: .square)
                             }
                             .buttonStyle(.plain)
                         }
