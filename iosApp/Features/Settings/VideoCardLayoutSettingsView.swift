@@ -76,7 +76,7 @@ struct VideoCardLayoutSettingsView: View {
                 }
 
                 if previewLayout == .grid {
-                    Text("默认布局下，主搜索保留列表样式。")
+                    Text("主搜索默认显示方形卡片网格。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
